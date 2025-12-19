@@ -9,7 +9,7 @@
 * Equipe de Elicitação: Juan Michel, Rairan Gomes, João Gustavo
 
 * Contato Principal do Cliente: José Carlos/ Analista de rede sênior
--
+
 ## 2. CONTEXTO DO PROJETO
 ### 2.1 Objetivo do Projeto
 O projeto visa desenvolver um sistema centralizado de gestão de ativos de rede para substituir o uso atual de folhas de cálculo manuais, eliminando a desorganização no controlo de hardware espalhado por diversos pontos de presença. O objetivo é permitir a identificação imediata e a monitorização técnica de equipamentos (como switches e OLTs) em tempo real, otimizando o tempo de manutenção e garantindo a integridade dos dados operacionais da empresa.
@@ -122,8 +122,9 @@ Fora do escopo (até onde sabemos):
 |----|------|-------|------------------|-------|-----------|-----------------|
 | SH-01 | José Carlos | Analista de rede sênior | Usuário Final | Médio | Alto | Alta para média( dependendo da demanda do dia)|
 | SH-02 | Felipe | Analista de rede pleno | Usuário Final | Baixo | Alto | Alta para média( dependendo da demanda do dia) |
+
 ### 4.2 Stakeholders a Confirmar
-não há
+## não houve nenhum acordo com Stakeholders.
 
 ## 5. TÉCNICAS DE ELICITAÇÃO PLANEJADAS
 ### 5.1 ENTREVISTAS ESTRUTURADAS
