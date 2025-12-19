@@ -128,30 +128,26 @@ não há
 ## 5. TÉCNICAS DE ELICITAÇÃO PLANEJADAS
 ### 5.1 ENTREVISTAS ESTRUTURADAS
 *Stakeholders: * [Lista de IDs: SH-01, SH-02 .]
-*Quantidade: * [Número de entrevistas]
-*Duração prevista: * [Por entrevista]
-*Local: * [Presencial/Remoto]
-*Ferramenta: * [Zoom/Teams/Presencial]
-*Roteiros preparados: *
-- [ ] Roteiro para executivos (45-60 min)
-- [ ] Roteiro para gestores (60 min)
-- [ ] Roteiro para usuários finais (60-90 min)
-- [ ] Roteiro para TI/técnicos (60 min)
-*Responsável: * [Nome]
+*Quantidade: * [Número de entrevistas: Duas]
+*Duração prevista: * [Por entrevista: 75 minutos(primeira); 30 minutos(Segunda)]
+*Local: * [Presencial]
+*Ferramenta: * [Presencial]
+*Roteiros preparados: 
+*- [ ] Roteiro para usuários finais (60-90 min)
+
+*Responsável: * [Juan Michel]
 -
 ### 5.2 OBSERVAÇÃO CONTEXTUAL
 *Processos a observar: *
-1. [Nome do processo] - [Local] - [Duração estimada]
-2. [Nome do processo] - [Local] - [Duração estimada]
+1. [Entrevistar] - [Escritório Ideal Web] - [75 a 30 minutos]
 *Usuários a observar: *
-- [Papel 1]: [Número de pessoas]
-- [Papel 2]: [Número de pessoas]
-*Duração total: * [Tempo]
-*Equipamentos necessários: *
-- [ ] Notebook
-- [ ] Câmera (SE permitido)
-- [ ] Template de observação impresso
-*Responsável: * [Nome]
+- [Usuário Final]: [2]
+*Duração total: * [105 minutos]
+*Equipamentos necessários: 
+
+*- [ ] Celular (Gravação de áudio, vídeo e foto)
+
+*Responsável: * [Rairan]
 -
 ### 5.3 WORKSHOP COLABORATIVO
 *Tipo: * [JAD / Brainstorming / Priorização / Outro]
@@ -173,18 +169,18 @@ não há
 - [ ] Snacks / Coffee break (importante!)
 -
 ### 5.4 QUESTIONÁRIO ONLINE
-*Plataforma: * [Google Forms / SurveyMonkey / Typeform]
-*Público-alvo: * [Descrição + quantidade estimada]
-*Duração do questionário: * [5-10 min recomendado]
+*Plataforma: * [Presencial]
+*Público-alvo: * [Os analistas de rede(2 esperados)]
+*Duração do questionário: * [90 min]
 *Perguntas-chave a incluir: *
 - Perfil do respondente
 - Problemas atuais
 - Prioridades
 - Satisfação com sistema atual (se aplicável)
-*Período de coleta: * [Data início] a [Data fim]
-*Meta de respostas: * [Número ou percentual]
-*Responsável: * [Nome]
-*Incentivo: * [Se houver - ex: sorteio]
+*Período de coleta: * [15/12/2025] a [17/12/2025]
+*Meta de respostas: * [Todas respondidas]
+*Responsável: * [Juan]
+*Incentivo: * []
 -
 ### 5.5 ANÁLISE DE DOCUMENTOS
 *Documentos a solicitar antecipadamente: *
