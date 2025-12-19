@@ -9,21 +9,57 @@
 *Contato Principal do Cliente: * [Nome, cargo, email, telefone]
 -
 ## 2. CONTEXTO DO PROJETO
-### 2.1 Objetivo do Projeto (em 2-3 frases)
-[Por que este projeto existe? Que problema resolve?]
+### 2.1 Objetivo do Projeto
+O projeto visa desenvolver um sistema centralizado de gestão de ativos de rede para substituir o uso atual de folhas de cálculo manuais, eliminando a desorganização no controlo de hardware espalhado por diversos pontos de presença. O objetivo é permitir a identificação imediata e a monitorização técnica de equipamentos (como switches e OLTs) em tempo real, otimizando o tempo de manutenção e garantindo a integridade dos dados operacionais da empresa.
 ### 2.2 Escopo Preliminar
-*Dentro do escopo: *
-- [Item 1]
-- [Item 2]
-*Fora do escopo (até onde sabemos): *
-- [Item 1]
-- [Item 2]
+Dentro do escopo:
+• Base de dados centralizada para registo de ativos de rede (switches, OLTs, routers, fontes e baterias) com suporte a classes de equipamentos.
+• Sistema de identificação única através de QR Codes ou números de série, permitindo consulta rápida via dispositivos móveis no terreno.
+• Integração com o protocolo SNMP para a recolha automática de dados técnicos, como uptime, temperatura, número de série e carga de processador.
+• Interface Gráfica (GUI) baseada em Web, oferecendo dashboards visuais para a gestão de falhas e estados dos ativos.
+• Módulo de Segurança Robusto, incluindo criptografia de dados, autenticação em duas etapas (2FA) e integração com Tacacs+ para controlo de permissões.
+• Integração com o ERP SGP para sincronização de dados de clientes e inventário já existente.
+Fora do escopo (até onde sabemos):
+• Gestão de património genérico, como mobiliário (mesas, cadeiras) ou outros itens não relacionados diretamente com a infraestrutura de rede.
+• Documentação de rede de fibra ótica (FTTH), uma vez que esta função já é desempenhada de forma satisfatória pelo sistema Geogrid.
+• Desenvolvimento de Portal do Cliente ou Aplicação Móvel para utilizadores finais, dado que a empresa já possui uma solução funcional na Play Store/App Store.
+• Funcionalidades de faturação, financeiro ou fiscal, que permanecem sob responsabilidade exclusiva do SGP (ERP).
+• Interface de Linha de Comando (CLI) como método principal de gestão para este software, priorizando-se a interface visual.
+
 ### 2.3 Restrições Conhecidas
-- Budget: [Valor ou faixa]
-- Timeline: [Datas críticas]
-- Tecnologias mandatórias: [Lista]
-- Regulamentações: [Quais]
--
+- Budget (Orçamento):
+
+    ◦ Embora a definição final do orçamento fuja à competência direta da equipa técnica entrevistada, foi enfatizado que o valor deve ser "viável" e "acessível".
+
+    ◦ Como referência de sucesso e baixo custo, a equipa mencionou que o sistema de aplicação móvel atual custa cerca de R$ 300, o que consideram um valor muito competitivo para o volume de funcionalidades oferecidas.
+
+- Timeline (Cronograma):
+
+    ◦ Datas Críticas: O sistema deve estar operacional preferencialmente antes do período de verão, que é quando a empresa enfrenta o seu maior pico de procura e dificuldades operacionais (gargalos).
+
+    ◦ SLA de Implementação: O projeto deve prever que a implementação não cause downtime prolongado, uma vez que a empresa opera com metas de disponibilidade de 99.9%.
+
+- Tecnologias mandatórias:
+
+    ◦ Protocolos de Rede: Suporte obrigatório ao SNMP para a recolha automática de dados (nome, uptime, temperatura, número de série e processador).
+
+    ◦ Interface: Deve ser uma GUI (Interface Gráfica) baseada em Web/HTML, rejeitando-se o uso de linha de comando (CLI) para este módulo de gestão.
+
+    ◦  Segurança: Integração com TACACS+ para controlo de permissões e suporte a acesso via SSH utilizando chaves.
+
+    ◦  Integração: Conexão obrigatória com o ERP SGP para sincronização de dados.
+
+    ◦  Linguagem de Automação: Compatibilidade ou suporte a scripts em Python (biblioteca Paramiko), que já é o padrão utilizado pela equipa para automação.
+
+
+- Regulamentações:
+
+    ◦ LGPD (Lei Geral de Proteção de Dados): Obrigatória para a proteção de dados sensíveis de clientes e logs de auditoria.
+
+    ◦ Marco Civil da Internet (Lei 12.965/2014): Fundamental para sistemas que operam em Provedores de Internet (ISP), tratando da guarda de registos e privacidade.
+
+    ◦ Segurança da Informação: Conformidade com políticas de criptografia AES-256 para dados em repouso e TLS 1.3 para dados em trânsito, conforme as boas práticas de segurança mencionadas na entrevista.
+
 ## 3. OBJETIVOS DA ELICITAÇÃO
 Marque os objetivos aplicáveis e adicione detalhes:
 - [ ] *Compreender processos de negócio atuais *
