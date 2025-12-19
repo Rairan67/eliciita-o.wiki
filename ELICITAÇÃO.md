@@ -16,16 +16,25 @@ O projeto visa desenvolver um sistema centralizado de gestão de ativos de rede 
 ### 2.2 Escopo Preliminar
 Dentro do escopo:
 • Base de dados centralizada para registo de ativos de rede (switches, OLTs, routers, fontes e baterias) com suporte a classes de equipamentos.
+
 • Sistema de identificação única através de QR Codes ou números de série, permitindo consulta rápida via dispositivos móveis no terreno.
+
 • Integração com o protocolo SNMP para a recolha automática de dados técnicos, como uptime, temperatura, número de série e carga de processador.
+
 • Interface Gráfica (GUI) baseada em Web, oferecendo dashboards visuais para a gestão de falhas e estados dos ativos.
+
 • Módulo de Segurança Robusto, incluindo criptografia de dados, autenticação em duas etapas (2FA) e integração com Tacacs+ para controlo de permissões.
+
 • Integração com o ERP SGP para sincronização de dados de clientes e inventário já existente.
+
 Fora do escopo (até onde sabemos):
 • Gestão de património genérico, como mobiliário (mesas, cadeiras) ou outros itens não relacionados diretamente com a infraestrutura de rede.
+
 • Documentação de rede de fibra ótica (FTTH), uma vez que esta função já é desempenhada de forma satisfatória pelo sistema Geogrid.
+
 • Desenvolvimento de Portal do Cliente ou Aplicação Móvel para utilizadores finais, dado que a empresa já possui uma solução funcional na Play Store/App Store.
 • Funcionalidades de faturação, financeiro ou fiscal, que permanecem sob responsabilidade exclusiva do SGP (ERP).
+
 • Interface de Linha de Comando (CLI) como método principal de gestão para este software, priorizando-se a interface visual.
 
 ### 2.3 Restrições Conhecidas
