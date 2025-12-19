@@ -142,7 +142,7 @@ Fora do escopo (até onde sabemos):
 
 * Processos a observar: *
 
-* 1. Entrevistar - Escritório Ideal Web - 75 a 30 minutos
+* Entrevistar - Escritório Ideal Web - 75 a 30 minutos
 
 * *Usuários a observar: *
 
@@ -154,8 +154,7 @@ Fora do escopo (até onde sabemos):
 
 * Celular (Gravação de áudio, vídeo e foto)
 
-* Responsável: * Rairan
--
+* Responsável: Rairan
 
 ### 5.3 QUESTIONÁRIO ONLINE
 * Plataforma: Presencial
