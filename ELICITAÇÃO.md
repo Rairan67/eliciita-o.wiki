@@ -106,6 +106,7 @@ Fora do escopo (até onde sabemos):
  -  Segurança:
 
     ◦  Nível necessário: [Crítico/Altíssimo].
+
     ◦  Requisitos: Criptografia de dados (AES-256), autenticação de dois fatores (MFA), uso de chaves SSH e integração obrigatória com TACACS+ para gestão de permissões.
 
  -  Sistemas legados que devem integrar:
