@@ -204,19 +204,8 @@ não há
 
 - [ ] Roteiros de entrevista no google docs
 -
-## 8. RISCOS E MITIGAÇÕES
-| ID | Risco | Probabilidade | Impacto | Mitigação | Plano B |
-|----|-------|---------------|---------|-----------|---------|
-| R01 | Stakeholder chave cancela | Média | Alto | Agendar com 2 semanas de anteced
-| R02 | Informações confidenciais | Alta | Alto | NDA assinado, acordos claros sobr
-| R03 | Conflitos entre stakeholders visíveis | Média | Médio | Entrevistas individ
-| R04 | Jargão técnico desconhecido | Alta | Médio | Pesquisa prévia do domínio, gl
-| R05 | Documentos não enviados a tempo | Alta | Médio | Solicitar com antecedência
-| R06 | Problemas técnicos (internet, gravação) | Média | Médio | Testes prévios, b
-| R07 | Stakeholders dispersos geograficamente | Baixa | Alto | Planejar viagens ou
-| R08 | Resistência organizacional ao projeto | Baixa | Alto | Enfatizar benefícios
 -
-## 9. ENTREGÁVEIS ESPERADOS
+## 8. ENTREGÁVEIS ESPERADOS
 Ao final da elicitação, devemos produzir:
 
 - [ ] *fotos
@@ -229,7 +218,7 @@ Ao final da elicitação, devemos produzir:
 - Relatório preliminar: [15/12/2025]
 - Documentação completa: [19/12/2025]
 -
-## 10. PRÓXIMOS PASSOS
+## 9. PRÓXIMOS PASSOS
 ### Imediatos (esta semana):
 1. [ ] Enviar email solicitando documentos (template anexo)
 2. [ ] Confirmar agendamentos já feitos
@@ -255,21 +244,21 @@ Ao final da elicitação, devemos produzir:
 4. [ ] Agendar sessão de validação
 5. [ ] Iterar conforme feedback
 -
-## 11. CONTATOS IMPORTANTES
+## 10. CONTATOS IMPORTANTES
 | Nome | Papel | Email | Telefone | Disponibilidade |
 |------|-------|-------|----------|-----------------|
 | [Nome] | Sponsor | email@empresa.com | (11) 9999-9999 | 2ª a 5ª, 14h-17h |
 | [Nome] | Ponto focal técnico | email@empresa.com | (11) 9999-8888 | Diário, 9h-18
 | [Nome] | Assistente para agendamentos | email@empresa.com | (11) 9999-7777 | Diár
 -
-## 12. NOTAS E OBSERVAÇÕES
+## 11. NOTAS E OBSERVAÇÕES
 [Espaço livre para anotações durante o planejamento]
 - Preferências do cliente mencionadas:
 - Sensibilidades organizacionais identificadas:
 - Oportunidades percebidas:
 - Red flags ou preocupações:
 -
-## 13. APROVAÇÕES DESTE PLANO
+## 12. APROVAÇÕES DESTE PLANO
 | Nome | Papel | Data | Assinatura |
 |------|-------|------|------------|
 | [Seu nome] | Analista/BA | | |
