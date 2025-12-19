@@ -1,14 +1,14 @@
 # PLANO DE ELICITAÇÃO DE REQUISITOS
 ## 1. INFORMAÇÕES GERAIS
-*Projeto: * [Sistema centralizado de gestão de ativos de rede]
+*Projeto: Sistema centralizado de gestão de ativos de rede
 
-*Cliente/Organização: * [Ideal Web]
+*Cliente/Organização: Ideal Web
 
-*Domínio/Setor: * [Internet Banda Larga]
+*Domínio/Setor: Internet Banda Larga
 
-*Equipe de Elicitação: * [Juan Michel, Rairan Gomes, João Gustavo]
+*Equipe de Elicitação: Juan Michel, Rairan Gomes, João Gustavo
 
-*Contato Principal do Cliente: * [José Carlos/ Analista de rede sênior]
+*Contato Principal do Cliente: José Carlos/ Analista de rede sênior
 -
 ## 2. CONTEXTO DO PROJETO
 ### 2.1 Objetivo do Projeto
