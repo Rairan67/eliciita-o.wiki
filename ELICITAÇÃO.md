@@ -169,19 +169,17 @@ não há
 *Meta de respostas: * [Todas respondidas]
 *Responsável: * [Juan]
 *Incentivo: * []
--
+
 ## 6. CRONOGRAMA DE ATIVIDADES
 | Semana | Dia | Horário | Atividade | Local | Participantes | Status |
 |--------|-----|---------|-----------|-------|---------------|--------|
-| Sem 1 | Seg | 14h-15h | Entrevista: SH-01 (CTO) | Remoto | João, Você | Agendado
-| Sem 1 | Ter | 09h-12h | Observação: Processo A | Escritório | Equipe Ops | Confir
-| Sem 1 | Qua | 14h-17h | Workshop JAD | Sala 301 | 8 pessoas | A confirmar |
-| . | . | . | . | . | . | . |
-*Ferramentas: *
-- Google Calendar com convites enviados
-- Lembretes 48h e 24h antes
-- Confirmação de participação obrigatória
--
+| Sem 1 | Seg | 17h-18:30h | Entrevista: SH-01, SH-02 | Presencial | Juan Michel, Rairan e João Gustavo | Concluido
+| Sem 1 | Qua | 10:30h-11h | Entrevista e processos internos: SH-01, SH-02 | Presencial | Juan Michel | Concluido
+
+## Ferramentas: 
+- Google Documentos para Leitura e resposta das perguntas.
+- Celular para gravação do áudio da entrevista.
+
 ## 7. MATERIAIS E FERRAMENTAS
 ### 7.1 Logística
 *Para entrevistas remotas: *
