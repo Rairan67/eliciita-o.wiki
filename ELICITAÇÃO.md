@@ -225,7 +225,7 @@ Ao final da elicitação, devemos produzir:
 | José Carlos | Usuário final/ Entrevistado | desconhecido | (86) 9490-1040|   2ª a 6ª, 8h-17h|
 -
 ## 10. NOTAS E OBSERVAÇÕES
-[Espaço livre para anotações durante o planejamento]
+
 - Preferências do cliente mencionadas:
 
     ◦  Interface Web (GUI): O cliente rejeita explicitamente interfaces de linha de comando (CLI) para este sistema, exigindo uma interface gráfica amigável baseada em HTML/Web.
