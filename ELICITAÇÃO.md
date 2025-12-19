@@ -247,8 +247,8 @@ Ao final da elicitação, devemos produzir:
 ## 10. CONTATOS IMPORTANTES
 | Nome | Papel | Email | Telefone | Disponibilidade |
 |------|-------|-------|----------|-----------------|
-| [Ideal Web] | Stakeholder | atendimento@idealwebpiaui.com.br| (86) 99913-4245 | 2ª a 6ª, 8h-17h |
-
+| Ideal Web | Stakeholder | atendimento@idealwebpiaui.com.br| (86) 99913-4245 | 2ª a 6ª, 8h-17h |
+| José Carlos | Usuário final/ Entrevistado | desconhecido | (86) 9490-1040|   2ª a 6ª, 8h-17h|
 -
 ## 11. NOTAS E OBSERVAÇÕES
 [Espaço livre para anotações durante o planejamento]
