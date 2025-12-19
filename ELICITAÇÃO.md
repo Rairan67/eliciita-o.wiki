@@ -287,5 +287,7 @@ Ao final da elicitação, devemos produzir:
 | [Nome cliente] | Sponsor do cliente | | |
 -
 *Versão: * 1.0
-*Última atualização: * [Data]
-*Próxima revisão: * [Após primeira semana de elicitação]
+
+*Última atualização: * 19/12/2025
+
+*Próxima revisão: * data indeterminada
