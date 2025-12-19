@@ -173,8 +173,8 @@ não há
 ## 6. CRONOGRAMA DE ATIVIDADES
 | Semana | Dia | Horário | Atividade | Local | Participantes | Status |
 |--------|-----|---------|-----------|-------|---------------|--------|
-| Sem 1 | Seg | 17h-18:30h | Entrevista: SH-01, SH-02 | Presencial | Juan Michel, Rairan e João Gustavo | Concluido
-| Sem 1 | Qua | 10:30h-11h | Entrevista e processos internos: SH-01, SH-02 | Presencial | Juan Michel | Concluido
+| Sem 1 | Seg | 17h-18:30h | Entrevista: SH-01, SH-02 | Escritório | Juan Michel, Rairan e João Gustavo | Concluido
+| Sem 1 | Qua | 10:30h-11h | Entrevista e processos internos: SH-01, SH-02 | Escritório | Juan Michel | Concluido
 
 ## Ferramentas: 
 - Google Documentos para Leitura e resposta das perguntas.
