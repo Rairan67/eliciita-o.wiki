@@ -128,48 +128,48 @@ Fora do escopo (até onde sabemos):
 
 ## 5. TÉCNICAS DE ELICITAÇÃO PLANEJADAS
 ### 5.1 ENTREVISTAS ESTRUTURADAS
-* Stakeholders: * [Lista de IDs: SH-01, SH-02 .]
-* Quantidade: * [Número de entrevistas: Duas]
-* Duração prevista: * [Por entrevista: 75 minutos(primeira); 30 minutos(Segunda)]
-* Local: * [Presencial]
-* Ferramenta: * [Presencial]
+* Stakeholders: SH-01, SH-02 
+* Número de entrevistas: Duas
+* Por entrevista: 75 minutos(primeira); 30 minutos(Segunda)
+* Local: Presencial
+* Ferramenta: Presencial
 * Roteiros preparados: 
 * Roteiro para usuários finais (60-90 min)
 
-*Responsável: * [Juan Michel]
+*Responsável: [Juan Michel
 -
 ### 5.2 OBSERVAÇÃO CONTEXTUAL
 
 * Processos a observar: *
 
-* 1. [Entrevistar] - [Escritório Ideal Web] - [75 a 30 minutos]
+* 1. Entrevistar - Escritório Ideal Web - 75 a 30 minutos
 
 * *Usuários a observar: *
 
-* [Usuário Final]: [2]
+* Usuário Final: 2
 
-* Duração total: * [105 minutos]
+* Duração total: 105 minutos
 
 * Equipamentos necessários: 
 
 * Celular (Gravação de áudio, vídeo e foto)
 
-* Responsável: * [Rairan]
+* Responsável: * Rairan
 -
 
 ### 5.3 QUESTIONÁRIO ONLINE
-* Plataforma: * [Presencial]
-* Público-alvo: * [Os analistas de rede(2 esperados)]
-* Duração do questionário: * [90 min]
-* Perguntas-chave a incluir: *
+* Plataforma: Presencial
+* Público-alvo: Os analistas de rede(2 esperados)
+* Duração do questionário: 90 min
+* Perguntas-chave a incluir: 
 * - Perfil do respondente
 * - Problemas atuais
 * - Prioridades
 * - Satisfação com sistema atual (se aplicável)
-* Período de coleta: * [15/12/2025] a [17/12/2025]
-* Meta de respostas: * [Todas respondidas]
-* Responsável: * [Juan]
-* Incentivo: * [Nenhum]
+* Período de coleta: 15/12/2025 a 17/12/2025
+* Meta de respostas: Todas respondidas
+* Responsável:  Juan
+* Incentivo:  Nenhum
 
 ## 6. CRONOGRAMA DE ATIVIDADES
 | Semana | Dia | Horário | Atividade | Local | Participantes | Status |
