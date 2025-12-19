@@ -253,10 +253,32 @@ Ao final da elicitação, devemos produzir:
 ## 11. NOTAS E OBSERVAÇÕES
 [Espaço livre para anotações durante o planejamento]
 - Preferências do cliente mencionadas:
+
+    ◦  Interface Web (GUI): O cliente rejeita explicitamente interfaces de linha de comando (CLI) para este sistema, exigindo uma interface gráfica amigável baseada em HTML/Web.
+
+    ◦  Idioma: Preferência pelo uso do Inglês na interface, por ser o padrão habitual da equipa técnica; o Português é considerado confuso em contextos técnicos específicos.
+
+    ◦  Modelo de Referência: O sistema deve ser inspirado no Netbox, focado na organização de bancos de dados para ativos de rede.
+
 - Sensibilidades organizacionais identificadas:
+
+    ◦  Crise de Talentos: Existe uma forte carência de recursos humanos especializados; a solução deve ser didática e automatizada para compensar a falta de profissionais seniores no terreno.
+
+    ◦ Operação Crítica: A empresa opera em regiões remotas do Piauí com metas de disponibilidade de 99.9%; o sistema não pode introduzir instabilidade na rede.
+ 
+
 - Oportunidades percebidas:
+
+    ◦  Eliminação de Planilhas: Existe um volume considerável de dados críticos atualmente "presos" em planilhas manuais que podem ser integrados numa base de dados única.
+
+    ◦  Eficiência Temporal: Seguindo o exemplo dos scripts em Python que reduziram o tempo de backup de um mês para 10 minutos, a gestão de ativos pode trazer um ganho de tempo similar para a operação.
+
 - Red flags ou preocupações:
--
+
+    ◦  Segurança de Dados (Risco Máximo): Se o banco de dados de ativos (com endereços IP e senhas) for hackeado, a empresa pode sofrer uma paralisação total. A segurança não pode ser negligenciada em prol da rapidez.
+
+    ◦    Integridade da Integração: A dependência do SGP (ERP) é alta; se a integração falhar, o sistema de ativos perderá a sua funcionalidade de sincronização.
+
 ## 12. APROVAÇÕES DESTE PLANO
 | Nome | Papel | Data | Assinatura |
 |------|-------|------|------------|
