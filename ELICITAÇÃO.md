@@ -104,8 +104,8 @@ Fora do escopo (até onde sabemos):
 ### 4.1 Stakeholders Confirmados
 | ID | Nome | Cargo | Papel no Projeto | Poder | Interesse | Disponibilidade |
 |----|------|-------|------------------|-------|-----------|-----------------|
-| SH-01 | [José Carlos] | [Analista de rede sênior] | Usuário Final | Médio | Alto | Alta para média( dependendo da demanda do dia)|
-| SH-02 | [Felipe] | [Analista de rede pleno] | Usuário Final | Baixo | Alto | Alta para média( dependendo da demanda do dia) |
+| SH-01 | José Carlos | Analista de rede sênior | Usuário Final | Médio | Alto | Alta para média( dependendo da demanda do dia)|
+| SH-02 | Felipe | Analista de rede pleno | Usuário Final | Baixo | Alto | Alta para média( dependendo da demanda do dia) |
 ### 4.2 Stakeholders a Confirmar
 não há
 
