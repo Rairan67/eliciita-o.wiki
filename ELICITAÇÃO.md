@@ -182,38 +182,27 @@ não há
 
 ## 7. MATERIAIS E FERRAMENTAS
 ### 7.1 Logística
-*Para entrevistas remotas: *
-- [ ] Link de videoconferência testado
-- [ ] Gravação habilitada (COM permissão)
-- [ ] Backup de internet (hotspot)
-- [ ] Fone de ouvido com microfone
-- [ ] Ambiente silencioso reservado
-*Para visita presencial: *
-- [ ] Endereço e instruções de acesso
-- [ ] Tempo de deslocamento calculado
-- [ ] Estacionamento/transporte planejado
-- [ ] Crachá de visitante (se necessário)
+
+- [ ] Gravação de áudio habilitada (COM permissão)
+- [ ] Documento do google docs como roteiro 
+- [ ] Ambiente silencioso reservado(escritório)
+- [ ] Endereço e instruções de acesso: escritório Ideal Web em São Gonçalo do PI
+- [ ] Tempo de deslocamento calculado: 15 minutos
+- [ ] transporte: carro 
+
+
 ### 7.2 Equipamentos
-- [ ] Laptop carregado + carregador
-- [ ] Bateria externa (power bank)
-- [ ] Hotspot móvel (backup internet)
-- [ ] Gravador de áudio (SE permitido)
+
 - [ ] Celular carregado
-- [ ] Cartões de visita
-- [ ] Bloco de notas físico + canetas
+
 ### 7.3 Software/Ferramentas
-- [ ] Software de diagramação (Lucidchart/Draw.io)
-- [ ] Ferramenta de notas (Notion/OneNote/Evernote)
-- [ ] Whiteboard digital (Miro/Mural)
-- [ ] Software de gravação testado
-- [ ] Template de documentos prontos
+
+- [ ] Software de gravação de áudio testado
+- [ ] documentos prontos no google docs
+
 ### 7.4 Documentos e Templates
-- [ ] Roteiros de entrevista impressos
-- [ ] Templates de observação
-- [ ] Formulários de consentimento
-- [ ] NDA assinado (se necessário)
-- [ ] Apresentação institucional
-- [ ] Glossário preliminar do domínio
+
+- [ ] Roteiros de entrevista no google docs
 -
 ## 8. RISCOS E MITIGAÇÕES
 | ID | Risco | Probabilidade | Impacto | Mitigação | Plano B |
