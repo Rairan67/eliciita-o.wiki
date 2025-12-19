@@ -285,9 +285,9 @@ Ao final da elicitação, devemos produzir:
 | [Seu nome] | Analista/BA | | |
 | [Nome gerente] | Gerente do projeto | | |
 | [Nome cliente] | Sponsor do cliente | | |
--
-*Versão: * 1.0
 
-*Última atualização: * 19/12/2025
+Versão:  1.0
 
-*Próxima revisão: * data indeterminada
+Última atualização: 19/12/2025
+
+Próxima revisão: data indeterminada
