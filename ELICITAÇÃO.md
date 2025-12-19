@@ -218,27 +218,16 @@ não há
 -
 ## 9. ENTREGÁVEIS ESPERADOS
 Ao final da elicitação, devemos produzir:
-- [ ] *Notas consolidadas * de todas entrevistas/workshops
-- [ ] *Gravações * organizadas e rotuladas (se aplicável)
-- [ ] *Transcrições * das entrevistas principais
-- [ ] *Diagramas de processos * As-Is (situação atual)
-- [ ] *Diagramas de processos * To-Be (situação desejada)
-- [ ] *Lista preliminar de requisitos * (categorizada e priorizada)
-- [ ] *Mapa completo de stakeholders * (power/interest matrix)
-- [ ] *Personas * (se aplicável)
-- [ ] *Jornadas do usuário * (user journeys)
-- [ ] *Glossário de termos * do domínio
-- [ ] *Matriz de rastreabilidade * (requisito → fonte)
-- [ ] *Wireframes/protótipos * (se aplicável)
-- [ ] *Relatório de análise * com insights
-- [ ] *Próximos passos * definidos
+
+- [ ] *fotos
+- [ ] *Gravações de audio e video(se aplicável)
+
+
 *Formato de entrega: *
-- Documentos em [Google Docs / SharePoint / Confluence]
-- Diagramas em [Lucidchart / Draw.io]
-- Código/arquivos em [GitHub / BitBucket]
+- Documentos em [Google Docs]
 *Prazo de entrega: *
-- Relatório preliminar: [Data]
-- Documentação completa: [Data]
+- Relatório preliminar: [15/12/2025]
+- Documentação completa: [19/12/2025]
 -
 ## 10. PRÓXIMOS PASSOS
 ### Imediatos (esta semana):
