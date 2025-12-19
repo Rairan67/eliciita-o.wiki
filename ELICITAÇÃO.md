@@ -138,36 +138,24 @@ não há
 *Responsável: * [Juan Michel]
 -
 ### 5.2 OBSERVAÇÃO CONTEXTUAL
+
 *Processos a observar: *
+
 1. [Entrevistar] - [Escritório Ideal Web] - [75 a 30 minutos]
+
 *Usuários a observar: *
+
 - [Usuário Final]: [2]
+
 *Duração total: * [105 minutos]
+
 *Equipamentos necessários: 
 
 *- [ ] Celular (Gravação de áudio, vídeo e foto)
 
 *Responsável: * [Rairan]
 -
-### 5.3 WORKSHOP COLABORATIVO
-*Tipo: * [JAD / Brainstorming / Priorização / Outro]
-*Participantes previstos: * [Lista ou quantidade]
-*Duração: * [3-4 horas típico]
-*Data preferencial: * [Data]
-*Local/Sala: * [Onde / Link]
-*Objetivos do workshop: *
-- [Objetivo 1]
-- [Objetivo 2]
-*Facilitador: * [Nome]
-*Apoio: * [Nome de quem ajuda]
-*Materiais: *
-- [ ] Whiteboard / Flipchart
-- [ ] Post-its coloridos
-- [ ] Marcadores
-- [ ] Projetor + laptop
-- [ ] Templates impressos
-- [ ] Snacks / Coffee break (importante!)
--
+
 ### 5.4 QUESTIONÁRIO ONLINE
 *Plataforma: * [Presencial]
 *Público-alvo: * [Os analistas de rede(2 esperados)]
@@ -181,32 +169,6 @@ não há
 *Meta de respostas: * [Todas respondidas]
 *Responsável: * [Juan]
 *Incentivo: * []
--
-### 5.5 ANÁLISE DE DOCUMENTOS
-*Documentos a solicitar antecipadamente: *
-*Essenciais: *
-- [ ] Organograma atualizado
-- [ ] Descrição de processos atuais (SOPs)
-- [ ] Fluxogramas existentes
-- [ ] Relatórios gerenciais típicos
-- [ ] Screenshots de sistemas atuais
-- [ ] Documentação de sistemas legados
-- [ ] Contratos de fornecedores/parceiros (se relevante)
-*Desejáveis: *
-- [ ] Dados de volume/performance
-- [ ] Histórico de problemas/incidentes
-- [ ] Pesquisas de satisfação anteriores
-- [ ] Projetos anteriores similares
-- [ ] Regulamentações aplicáveis
-*Deadline para envio: * [Data - pelo menos 1 semana antes da visita]
-*Contato para solicitar: * [Nome e email]
--
-### 5.6 PROTOTIPAGEM (se aplicável)
-*Momento: * [Após primeira rodada de entrevistas]
-*Ferramentas: * [Figma / Balsamiq / Papel]
-*Fidelidade: * [Baixa / Média / Alta]
-*Iterações previstas: * [Número]
-*Responsável: * [Designer ou você mesmo]
 -
 ## 6. CRONOGRAMA DE ATIVIDADES
 | Semana | Dia | Horário | Atividade | Local | Participantes | Status |
