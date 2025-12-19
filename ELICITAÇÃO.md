@@ -1,12 +1,14 @@
 # PLANO DE ELICITAÇÃO DE REQUISITOS
 ## 1. INFORMAÇÕES GERAIS
-*Projeto: * [Nome completo do projeto/sistema]
-*Cliente/Organização: * [Nome oficial]
-*Domínio/Setor: * [Ex: E-commerce / Saúde / Logística]
-*Data do Plano: * [Data]
-*Responsável pela Elicitação: * [Seu nome]
-*Equipe de Elicitação: * [Outros participantes]
-*Contato Principal do Cliente: * [Nome, cargo, email, telefone]
+*Projeto: * [Sistema centralizado de gestão de ativos de rede]
+
+*Cliente/Organização: * [Ideal Web]
+
+*Domínio/Setor: * [Internet Banda Larga]
+
+*Equipe de Elicitação: * [Juan Michel, Rairan Gomes, João Gustavo]
+
+*Contato Principal do Cliente: * [José Carlos/ Analista de rede sênior]
 -
 ## 2. CONTEXTO DO PROJETO
 ### 2.1 Objetivo do Projeto
