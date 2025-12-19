@@ -247,9 +247,8 @@ Ao final da elicitação, devemos produzir:
 ## 10. CONTATOS IMPORTANTES
 | Nome | Papel | Email | Telefone | Disponibilidade |
 |------|-------|-------|----------|-----------------|
-| [Nome] | Sponsor | email@empresa.com | (11) 9999-9999 | 2ª a 5ª, 14h-17h |
-| [Nome] | Ponto focal técnico | email@empresa.com | (11) 9999-8888 | Diário, 9h-18
-| [Nome] | Assistente para agendamentos | email@empresa.com | (11) 9999-7777 | Diár
+| [Ideal Web] | Stakeholder | atendimento@idealwebpiaui.com.br| (86) 99913-4245 | 2ª a 6ª, 8h-17h |
+
 -
 ## 11. NOTAS E OBSERVAÇÕES
 [Espaço livre para anotações durante o planejamento]
