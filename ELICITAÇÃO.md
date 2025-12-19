@@ -1,14 +1,14 @@
 # PLANO DE ELICITAÇÃO DE REQUISITOS
 ## 1. INFORMAÇÕES GERAIS
-*Projeto: Sistema centralizado de gestão de ativos de rede
+* Projeto: Sistema centralizado de gestão de ativos de rede
 
-*Cliente/Organização: Ideal Web
+* Cliente/Organização: Ideal Web
 
-*Domínio/Setor: Internet Banda Larga
+* Domínio/Setor: Internet Banda Larga
 
-*Equipe de Elicitação: Juan Michel, Rairan Gomes, João Gustavo
+* Equipe de Elicitação: Juan Michel, Rairan Gomes, João Gustavo
 
-*Contato Principal do Cliente: José Carlos/ Analista de rede sênior
+* Contato Principal do Cliente: José Carlos/ Analista de rede sênior
 -
 ## 2. CONTEXTO DO PROJETO
 ### 2.1 Objetivo do Projeto
@@ -127,48 +127,48 @@ não há
 
 ## 5. TÉCNICAS DE ELICITAÇÃO PLANEJADAS
 ### 5.1 ENTREVISTAS ESTRUTURADAS
-*Stakeholders: * [Lista de IDs: SH-01, SH-02 .]
-*Quantidade: * [Número de entrevistas: Duas]
-*Duração prevista: * [Por entrevista: 75 minutos(primeira); 30 minutos(Segunda)]
-*Local: * [Presencial]
-*Ferramenta: * [Presencial]
-*Roteiros preparados: 
-*- [ ] Roteiro para usuários finais (60-90 min)
+* Stakeholders: * [Lista de IDs: SH-01, SH-02 .]
+* Quantidade: * [Número de entrevistas: Duas]
+* Duração prevista: * [Por entrevista: 75 minutos(primeira); 30 minutos(Segunda)]
+* Local: * [Presencial]
+* Ferramenta: * [Presencial]
+* Roteiros preparados: 
+* Roteiro para usuários finais (60-90 min)
 
 *Responsável: * [Juan Michel]
 -
 ### 5.2 OBSERVAÇÃO CONTEXTUAL
 
-*Processos a observar: *
+* Processos a observar: *
 
-1. [Entrevistar] - [Escritório Ideal Web] - [75 a 30 minutos]
+* 1. [Entrevistar] - [Escritório Ideal Web] - [75 a 30 minutos]
 
-*Usuários a observar: *
+* *Usuários a observar: *
 
-- [Usuário Final]: [2]
+* [Usuário Final]: [2]
 
-*Duração total: * [105 minutos]
+* Duração total: * [105 minutos]
 
-*Equipamentos necessários: 
+* Equipamentos necessários: 
 
-*- [ ] Celular (Gravação de áudio, vídeo e foto)
+* Celular (Gravação de áudio, vídeo e foto)
 
-*Responsável: * [Rairan]
+* Responsável: * [Rairan]
 -
 
-### 5.4 QUESTIONÁRIO ONLINE
-*Plataforma: * [Presencial]
-*Público-alvo: * [Os analistas de rede(2 esperados)]
-*Duração do questionário: * [90 min]
-*Perguntas-chave a incluir: *
-- Perfil do respondente
-- Problemas atuais
-- Prioridades
-- Satisfação com sistema atual (se aplicável)
-*Período de coleta: * [15/12/2025] a [17/12/2025]
-*Meta de respostas: * [Todas respondidas]
-*Responsável: * [Juan]
-*Incentivo: * []
+### 5.3 QUESTIONÁRIO ONLINE
+* Plataforma: * [Presencial]
+* Público-alvo: * [Os analistas de rede(2 esperados)]
+* Duração do questionário: * [90 min]
+* Perguntas-chave a incluir: *
+* - Perfil do respondente
+* - Problemas atuais
+* - Prioridades
+* - Satisfação com sistema atual (se aplicável)
+* Período de coleta: * [15/12/2025] a [17/12/2025]
+* Meta de respostas: * [Todas respondidas]
+* Responsável: * [Juan]
+* Incentivo: * [Nenhum]
 
 ## 6. CRONOGRAMA DE ATIVIDADES
 | Semana | Dia | Horário | Atividade | Local | Participantes | Status |
@@ -183,40 +183,43 @@ não há
 ## 7. MATERIAIS E FERRAMENTAS
 ### 7.1 Logística
 
-- [ ] Gravação de áudio habilitada (COM permissão)
-- [ ] Documento do google docs como roteiro 
-- [ ] Ambiente silencioso reservado(escritório)
-- [ ] Endereço e instruções de acesso: escritório Ideal Web em São Gonçalo do PI
-- [ ] Tempo de deslocamento calculado: 15 minutos
-- [ ] transporte: carro 
+* - Gravação de áudio habilitada (COM permissão)
+* - Documento do google docs como roteiro 
+* - Ambiente silencioso reservado(escritório)
+* - Endereço e instruções de acesso: escritório Ideal Web em São Gonçalo do PI
+* - Tempo de deslocamento calculado: 15 minutos
+* - transporte: carro 
 
 
 ### 7.2 Equipamentos
 
-- [ ] Celular carregado
+* -Celular carregado
 
 ### 7.3 Software/Ferramentas
 
-- [ ] Software de gravação de áudio testado
-- [ ] documentos prontos no google docs
+* - Software de gravação de áudio testado
+* - documentos prontos no google docs
 
 ### 7.4 Documentos e Templates
 
-- [ ] Roteiros de entrevista no google docs
--
--
+* - Roteiros de entrevista no google docs
+
 ## 8. ENTREGÁVEIS ESPERADOS
+
 Ao final da elicitação, devemos produzir:
 
-- [ ] *fotos
-- [ ] *Gravações de audio e video(se aplicável)
+* - fotos
+* - Gravações de audio e video(se aplicável)
 
 
-*Formato de entrega: *
-- Documentos em [Google Docs]
-*Prazo de entrega: *
-- Relatório preliminar: [15/12/2025]
-- Documentação completa: [19/12/2025]
+*Formato de entrega: 
+
+* - Documentos em [Google Docs]
+
+*Prazo de entrega: 
+
+* - Relatório preliminar: [15/12/2025]
+* - Documentação completa: [19/12/2025]
 
 ## 9. CONTATOS IMPORTANTES
 | Nome | Papel | Email | Telefone | Disponibilidade |
