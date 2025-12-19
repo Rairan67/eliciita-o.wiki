@@ -81,27 +81,41 @@ Fora do escopo (até onde sabemos):
 
     ◦ O sistema lida com infraestrutura crítica; qualquer erro na especificação de ativos ou permissões pode paralisar a operação da empresa ou causar fugas de dados sensíveis.
 
-- Áreas com mais problemas reportados: [Lista]
-- Problemas já conhecidos: [Lista]
-- [ ] *Mapear stakeholders e suas necessidades *
-- Grupos de stakeholders esperados: [Lista]
-- Conflitos potenciais conhecidos: [Descrição]
-- [ ] *Levantar requisitos funcionais prioritários *
-- Features obrigatórias conhecidas: [Lista]
-- Features discutíveis: [Lista]
-- [ ] *Identificar requisitos não-funcionais *
-- Performance: [Expectativas]
-- Segurança: [Nível necessário]
-- Compliance: [Requisitos]
-- [ ] *Identificar restrições técnicas e organizacionais *
-- Sistemas legados que devem integrar: [Lista]
-- Infraestrutura existente: [Descrição]
-- Políticas internas: [Quais]
-- [ ] *Compreender métricas de sucesso do negócio *
-- KPIs atuais: [Lista]
-- Metas para novo sistema: [Lista]
-- [ ] *Outros: * [Especificar]
--
+ -  Identificar problemas e dores específicas:
+
+    ◦  Gestão de ativos "cega": Dependência excessiva de planilhas para localizar e identificar equipamentos em 60 POPs e 22 cidades.
+    ◦  Escassez de recursos humanos: Necessidade de automação para compensar a falta de profissionais técnicos especializados.
+    ◦  Fatores externos: Alto índice de retrabalho devido a queimadas e rompimentos de fibra.
+
+ -  Grupos de stakeholders esperados:
+
+    ◦  Equipa Técnica (Utilizadores Chave): José Carlos (Analista Sénior), Felipe (Analista Pleno) e equipa de infraestrutura/NOC.
+
+ -  Features obrigatórias conhecidas:
+
+    ◦  Identificação por QR Code: Consulta rápida de dados do ativo em campo via telemóvel.
+    ◦  Inventário por Classes: Organização de switches, OLTs, fontes e baterias num banco de dados estruturado.
+    ◦  Automação SNMP: Captura automática de uptime, temperatura, número de série e carga de CPU.
+    ◦  Interface Gráfica (GUI): Acesso via Web/HTML, eliminando a dependência exclusiva de linhas de comando (CLI) para gestão.
+
+ -  Performance:
+
+    ◦  Tempo de Resposta: Instantâneo/em segundos; atualização de dados de monitorização a cada 10 segundos.
+    ◦  Disponibilidade: 99.9% (Uptime crítico), garantindo que o sistema esteja sempre acessível para manutenções de emergência.
+
+ -  Segurança:
+
+    ◦  Nível necessário: [Crítico/Altíssimo].
+    ◦  Requisitos: Criptografia de dados (AES-256), autenticação de dois fatores (MFA), uso de chaves SSH e integração obrigatória com TACACS+ para gestão de permissões.
+
+ -  Sistemas legados que devem integrar:
+
+    ◦  SGP (ERP): Para sincronização de cadastros e inventário.
+
+    ◦  Zabbix/Grafana: Para correlação de alertas e estados de rede.
+
+    ◦  Servidor TACACS+: Para validação centralizada de credenciais e aceso.
+
 ## 4. STAKEHOLDERS MAPEADOS
 ### 4.1 Stakeholders Confirmados
 | ID | Nome | Cargo | Papel no Projeto | Poder | Interesse | Disponibilidade |
