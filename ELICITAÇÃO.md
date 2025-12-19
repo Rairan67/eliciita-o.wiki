@@ -102,9 +102,8 @@ Marque os objetivos aplicáveis e adicione detalhes:
 ### 4.1 Stakeholders Confirmados
 | ID | Nome | Cargo | Papel no Projeto | Poder | Interesse | Disponibilidade |
 |----|------|-------|------------------|-------|-----------|-----------------|
-| SH-01 | [Nome] | [Cargo] | Sponsor executivo | Alto | Alto | Limitada (agendar co
-| SH-02 | [Nome] | [Cargo] | Usuário final chave | Baixo | Alto | Alta (flexível) |
-| SH-03 | [Nome] | [Cargo] | Aprovador técnico | Alto | Médio | Média (agendar com
+| SH-01 | [José Carlos] | [Analista de rede sênior] | Usuário Final | Médio | Alto | Alta para média( dependendo da demanda do dia)|
+| SH-02 | [Felipe] | [Analista de rede pleno] | Usuário Final | Baixo | Alto | Alta para média( dependendo da demanda do dia) |
 ### 4.2 Stakeholders a Confirmar
 - [Nome ou cargo] - [Razão da incerteza]
 - [Ex: "Não sabemos quem é o dono do processo X"]
