@@ -217,40 +217,14 @@ Ao final da elicitação, devemos produzir:
 *Prazo de entrega: *
 - Relatório preliminar: [15/12/2025]
 - Documentação completa: [19/12/2025]
--
-## 9. PRÓXIMOS PASSOS
-### Imediatos (esta semana):
-1. [ ] Enviar email solicitando documentos (template anexo)
-2. [ ] Confirmar agendamentos já feitos
-3. [ ] Finalizar roteiros de entrevista
-4. [ ] Preparar apresentação institucional
-5. [ ] Testar ferramentas de gravação/videoconferência
-### Antes da primeira visita/entrevista:
-1. [ ] Revisar toda pesquisa de domínio
-2. [ ] Estudar documentos enviados pelo cliente
-3. [ ] Preparar perguntas específicas baseadas nos documentos
-4. [ ] Confirmar agenda final
-5. [ ] Preparar kit de materiais
-### Durante a elicitação:
-1. [ ] Anotar tudo (mesmo o que parece óbvio)
-2. [ ] Tirar fotos de whiteboards (com permissão)
-3. [ ] Fazer backup diário de notas
-4. [ ] Revisar/transcrever notas no mesmo dia
-5. [ ] Identificar gaps para próximas sessões
-### Pós-elicitação:
-1. [ ] Consolidar todas as informações
-2. [ ] Analisar e sintetizar
-3. [ ] Criar documento de requisitos
-4. [ ] Agendar sessão de validação
-5. [ ] Iterar conforme feedback
--
-## 10. CONTATOS IMPORTANTES
+
+## 9. CONTATOS IMPORTANTES
 | Nome | Papel | Email | Telefone | Disponibilidade |
 |------|-------|-------|----------|-----------------|
 | Ideal Web | Stakeholder | atendimento@idealwebpiaui.com.br| (86) 99913-4245 | 2ª a 6ª, 8h-17h |
 | José Carlos | Usuário final/ Entrevistado | desconhecido | (86) 9490-1040|   2ª a 6ª, 8h-17h|
 -
-## 11. NOTAS E OBSERVAÇÕES
+## 10. NOTAS E OBSERVAÇÕES
 [Espaço livre para anotações durante o planejamento]
 - Preferências do cliente mencionadas:
 
@@ -279,12 +253,6 @@ Ao final da elicitação, devemos produzir:
 
     ◦    Integridade da Integração: A dependência do SGP (ERP) é alta; se a integração falhar, o sistema de ativos perderá a sua funcionalidade de sincronização.
 
-## 12. APROVAÇÕES DESTE PLANO
-| Nome | Papel | Data | Assinatura |
-|------|-------|------|------------|
-| [Seu nome] | Analista/BA | | |
-| [Nome gerente] | Gerente do projeto | | |
-| [Nome cliente] | Sponsor do cliente | | |
 
 Versão:  1.0
 
