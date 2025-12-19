@@ -107,13 +107,8 @@ Fora do escopo (até onde sabemos):
 | SH-01 | [José Carlos] | [Analista de rede sênior] | Usuário Final | Médio | Alto | Alta para média( dependendo da demanda do dia)|
 | SH-02 | [Felipe] | [Analista de rede pleno] | Usuário Final | Baixo | Alto | Alta para média( dependendo da demanda do dia) |
 ### 4.2 Stakeholders a Confirmar
-- [Nome ou cargo] - [Razão da incerteza]
-- [Ex: "Não sabemos quem é o dono do processo X"]
-### 4.3 Grupo de Usuários Finais
-- Quantidade estimada: [Número]
-- Perfis: [Descrição]
-- Representantes para entrevistas: [Número necessário]
--
+não há
+
 ## 5. TÉCNICAS DE ELICITAÇÃO PLANEJADAS
 ### 5.1 ENTREVISTAS ESTRUTURADAS
 *Stakeholders: * [Lista de IDs: SH-01, SH-02 .]
