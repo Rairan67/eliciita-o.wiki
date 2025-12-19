@@ -77,8 +77,10 @@ Fora do escopo (até onde sabemos):
     ◦  Processos prioritários: Mapear o fluxo de ativação de novos clientes (do pedido no SGP à instalação), a gestão de falhas via monitorização SNMP e a documentação de rede FTTH no Geogrid.
 
 
-- Nível de detalhe necessário: [Alto/Médio/Baixo]
-- [ ] *Identificar problemas e dores específicas *
+- Nível de detalhe necessário: Alto
+
+    ◦ O sistema lida com infraestrutura crítica; qualquer erro na especificação de ativos ou permissões pode paralisar a operação da empresa ou causar fugas de dados sensíveis.
+
 - Áreas com mais problemas reportados: [Lista]
 - Problemas já conhecidos: [Lista]
 - [ ] *Mapear stakeholders e suas necessidades *
