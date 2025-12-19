@@ -72,9 +72,11 @@ Fora do escopo (até onde sabemos):
     ◦ Segurança da Informação: Conformidade com políticas de criptografia AES-256 para dados em repouso e TLS 1.3 para dados em trânsito, conforme as boas práticas de segurança mencionadas na entrevista.
 
 ## 3. OBJETIVOS DA ELICITAÇÃO
-Marque os objetivos aplicáveis e adicione detalhes:
-- [ ] *Compreender processos de negócio atuais *
-- Processos prioritários: [Lista]
+- Compreender processos de negócio atuais
+
+    ◦  Processos prioritários: Mapear o fluxo de ativação de novos clientes (do pedido no SGP à instalação), a gestão de falhas via monitorização SNMP e a documentação de rede FTTH no Geogrid.
+
+
 - Nível de detalhe necessário: [Alto/Médio/Baixo]
 - [ ] *Identificar problemas e dores específicas *
 - Áreas com mais problemas reportados: [Lista]
