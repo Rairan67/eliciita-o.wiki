@@ -124,7 +124,7 @@ Fora do escopo (até onde sabemos):
 | SH-02 | Felipe | Analista de rede pleno | Usuário Final | Baixo | Alto | Alta para média( dependendo da demanda do dia) |
 
 ### 4.2 Stakeholders a Confirmar
-## não houve nenhum acordo com Stakeholders.
+## não houve nenhum acordo com Stakeholders futuros.
 
 ## 5. TÉCNICAS DE ELICITAÇÃO PLANEJADAS
 ### 5.1 ENTREVISTAS ESTRUTURADAS
